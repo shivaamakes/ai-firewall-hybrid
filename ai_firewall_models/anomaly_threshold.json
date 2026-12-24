@@ -1,0 +1,7 @@
+{
+ "threshold": 0.02575165033340454,
+ "dnn_block_threshold": 0.9,
+ "dnn_quarantine_threshold": 0.5,
+ "anomaly_ratio_threshold": 1.0,
+ "threshold_method": "97th percentile of autoencoder MSE on held-out NORMAL training data. Recalibrate on your own benign traffic with calibrate_threshold.py"
+}

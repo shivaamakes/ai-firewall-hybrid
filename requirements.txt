@@ -1,0 +1,9 @@
+tensorflow>=2.16        # Keras 3 (.keras model files)
+numpy
+pandas
+scapy>=2.5
+streamlit>=1.35
+plotly
+flask>=3.0
+requests
+scikit-learn            # only needed for train_models.py
